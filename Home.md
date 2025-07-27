@@ -1,0 +1,3 @@
+## Welcome to the django_role_based_login wiki!
+
+A secure, scalable Django web application that implements role-based login authentication using MySQL as the database backend. This project supports user roles like Counsellor, HOD, Accountant, and Principal, and redirects each to a custom dashboard after login. Perfect for college or institutional admission workflows, internal panels, or any system requiring controlled role access.
